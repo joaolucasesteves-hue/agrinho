@@ -1,0 +1,364 @@
+/* Configurações Globais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background-color: #f8fafc;
+    color: #1e293b;
+    scroll-behavior: smooth;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #ffffff;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header .logo {
+    font-size: 24px;
+    font-weight: 800;
+    color: #0f172a;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+header .logo span {
+    color: #16a34a;
+}
+
+/* Animação do Ícone do Logo */
+.animated-icon {
+    color: #16a34a;
+    animation: pulse 2s infinite;
+}
+
+header nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: #475569;
+    font-weight: 600;
+    font-size: 15px;
+    transition: color 0.3s;
+}
+
+header nav ul li a:hover {
+    color: #16a34a;
+}
+
+/* Hero Section Avançada */
+.hero {
+    height: 75vh;
+    background: linear-gradient(135deg, rgba(15, 23, 42, 0.85), rgba(22, 163, 74, 0.5)), 
+                url('https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=1200&q=80') no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 0 20px;
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.badge {
+    background-color: rgba(34, 197, 94, 0.2);
+    border: 1px solid #4ade80;
+    color: #4ade80;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 {
+    font-size: 52px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    animation: slideInDown 0.8s ease-out;
+}
+
+.hero-content p {
+    font-size: 20px;
+    color: #e2e8f0;
+    margin-bottom: 35px;
+    font-weight: 300;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.btn {
+    padding: 14px 32px;
+    border-radius: 8px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: #16a34a;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #15803d;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: white;
+    border: 2px solid white;
+}
+
+.btn-secondary:hover {
+    background-color: white;
+    color: #0f172a;
+}
+
+/* Grid de Cards */
+.cards-section {
+    padding: 80px 8%;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-header h2 {
+    font-size: 36px;
+    color: #0f172a;
+    margin-bottom: 10px;
+}
+
+.container-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* Estrutura Interna do Card */
+.card {
+    background-color: white;
+    border-radius: 16px;
+    overflow: hidden;
+    width: 360px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+    border: 1px solid #f1f5f9;
+    transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1), box-shadow 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 25px -5px rgba(22, 163, 74, 0.15);
+}
+
+.card-image {
+    height: 220px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.card-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: rgba(15, 23, 42, 0.85);
+    color: white;
+    padding: 4px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.solar { background-image: url('https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=500&q=80'); }
+.eolica { background-image: url('https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=500&q=80'); }
+.biomassa { background-image: url('https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?auto=format&fit=crop&w=500&q=80'); }
+
+.card-content {
+    padding: 30px;
+}
+
+.card-content h3 {
+    font-size: 22px;
+    color: #0f172a;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Cores específicas para os ícones */
+.text-solar { color: #eab308; }
+.text-eolica { color: #06b6d4; }
+.text-biomassa { color: #84cc16; }
+
+.card-description {
+    color: #64748b;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+/* Lista de especificações dentro do card */
+.specs {
+    list-style: none;
+    border-top: 1px solid #f1f5f9;
+    padding-top: 15px;
+}
+
+.specs li {
+    font-size: 14px;
+    color: #475569;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.specs li i {
+    color: #16a34a;
+    margin-top: 3px;
+}
+
+/* Seção de Métricas (Contadores visuais) */
+.metrics-section {
+    background-color: #0f172a;
+    color: white;
+    padding: 60px 8%;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 40px;
+    text-align: center;
+}
+
+.metric-box i {
+    font-size: 36px;
+    color: #4ade80;
+    margin-bottom: 15px;
+}
+
+.metric-box h3 {
+    font-size: 40px;
+    font-weight: 800;
+    color: white;
+}
+
+.metric-box p {
+    color: #94a3b8;
+    font-size: 14px;
+    max-width: 200px;
+    margin: 0 auto;
+}
+
+/* Seção de Guias Rápidos */
+.guides-section {
+    padding: 80px 8%;
+    background-color: #f1f5f9;
+    text-align: center;
+}
+
+.guides-section h2 {
+    font-size: 32px;
+    margin-bottom: 5px;
+    color: #0f172a;
+}
+
+.guide-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+
+.guide-item {
+    background-color: white;
+    padding: 40px 30px;
+    border-radius: 12px;
+    width: 320px;
+    text-align: left;
+    position: relative;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.02);
+}
+
+.guide-num {
+    font-size: 48px;
+    font-weight: 900;
+    color: #e2e8f0;
+    position: absolute;
+    top: 10px;
+    right: 20px;
+}
+
+.guide-item h4 {
+    font-size: 18px;
+    color: #0f172a;
+    margin-bottom: 10px;
+    position: relative;
+    z-index: 2;
+}
+
+.guide-item p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* Rodapé */
+footer {
+    background-color: #020617;
+    color: #64748b;
+    text-align: center;
+    padding: 30px;
+    font-size: 14px;
+    border-top: 1px solid #1e293b;
+}
+
+/* --- KEYFRAMES (Animações puras via CSS) --- */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+@keyframes slideInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
